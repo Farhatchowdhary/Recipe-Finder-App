@@ -19,7 +19,7 @@ A simple and responsive Recipe Finder web application built using HTML, CSS, and
 
 ## 🔗 Live Demo
 
-https://your-live-link.vercel.app/
+https://recipe-finder-app-rust-seven.vercel.app/
 
 ## 📂 GitHub
 
